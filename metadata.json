@@ -1,0 +1,6 @@
+{
+  "name": "VFD Studio — Music Player, Equalizador & MilkDrop2",
+  "description": "Player de música com equalizador real de 10 bandas, 10 barras VFD LCD AMOLED, 14 efeitos VU, cores arco-íris, pasta permanente e motor MilkDrop2 WebGL com presets .milk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
